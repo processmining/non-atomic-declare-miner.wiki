@@ -15,4 +15,3 @@ The experiments with synthetic logs have been conducted to verify that (i) the l
 The log has been taken from an incident and problem management system called [VINST] (http://www.win.tue.nl/bpi/doku.php?id=2013:challenge&redirect=1id=2013/challenge). The VINST system includes the
 activities required to diagnose the root causes of incidents and to secure the resolution of those problems ensuring high levels of service quality and availability of services operated by Volvo IT.
 The log contains 7,554 cases and 65,533 events and is characterized by four different activities and 14 event types like.
-For this log, the lifecycle identification has been performed through a FIFO-based approach.
