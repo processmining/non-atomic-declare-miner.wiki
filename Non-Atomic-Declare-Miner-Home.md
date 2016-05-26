@@ -6,7 +6,7 @@ This release allow the following command line switches:
 
 -Duse-console="true|false" in order to enable or disable the output in console
 
--Dlog="<path to logfile">
+-Dlog="path to logfile"
 
 -Dlifecycle="xes|bpi" - Choose the reference lifecycle that the input log must conform to (XES standard or BPI2013 one)
 
