@@ -10,5 +10,5 @@ This release allow the following command line switches:
 
 -Dlifecycle="xes|bpi" - Choose the reference lifecycle that the input log must conform to (XES standard or BPI2013 one)
 
--Dconfidence=<float> - Choose the confidence threshold that can be used to prune constraints under a given level of confidence
+-Dconfidence=\<float\> - Choose the confidence threshold that can be used to prune constraints under a given level of confidence
 
