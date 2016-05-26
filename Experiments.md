@@ -9,7 +9,7 @@ The synthetic logs are obtained from the insurance claim process presented in [B
 This process describes the handling of health insurance claims in a travel agency, from the
 registration up to the claim archiving. The logs have been generated artificially by injecting them with 3 different behaviors.
 The experiments with synthetic logs have been conducted to verify that (i) the lifecycle identification with event correlations has been correctly implemented and (ii) the mining results reflect the behavior injected in the 3 synthetic logs: [synthetic log 2](https://github.com/processmining/non-atomic-declare-miner/blob/master/syntheticlog1.xes), .
-The processes described by log 1, log 2 e log 3 are respectively reported in Figure 1, [Figure 2] (https://github.com/processmining/non-atomic-declare-miner/blob/master/images/log2.png), [Figure 3](https://github.com/processmining/non-atomic-declare-miner/blob/master/images/log3.png).
+The processes described by log [case A](https://github.com/processmining/non-atomic-declare-miner/blob/master/experiments/synthetic-log-a/synthetic-log-a.xes), log 2 e log 3 are respectively reported in Figure 1, [Figure 2] (https://github.com/processmining/non-atomic-declare-miner/blob/master/images/log2.png), [Figure 3](https://github.com/processmining/non-atomic-declare-miner/blob/master/images/log3.png).
 
 ###BPI Challenge 2013
 
