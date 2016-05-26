@@ -1,2 +1,3 @@
 Publications:  
-Mario Luca Bernardi, Marta Cimitile, Chiara Di Francescomarino, Fabrizio Maria Maggi, Using Discriminative Rule Mining to Discover Declarative Process Models with Non-atomic Activities. 281-295 2014 RuleML http://dx.doi.org/10.1007/978-3-319-09870-8_21
+* Mario Luca Bernardi, Marta Cimitile, Chiara Di Francescomarino, Fabrizio Maria Maggi, Using Discriminative Rule Mining to Discover Declarative Process Models with Non-atomic Activities. 281-295 2014 RuleML http://dx.doi.org/10.1007/978-3-319-09870-8_21
+* Claudio Di Ciccio, Mario Luca Bernardi, Marta Cimitile, Fabrizio Maria Maggi, Generating Event Logs Through the Simulation of Declare Models. 20-36 2015 EOMAS@CAiSE http://dx.doi.org/10.1007/978-3-319-24626-0_2 conf/caise/2015eomas db/conf/caise/eomas2015.html#CiccioBCM15
