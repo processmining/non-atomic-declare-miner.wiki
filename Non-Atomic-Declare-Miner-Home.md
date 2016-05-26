@@ -6,7 +6,7 @@ Non-atomic-declare-miner is a tool to discover declarative specifications from l
 The [distribution](https://github.com/processmining/non-atomic-declare-miner/tree/master/distribution) folder contains a binary distribution of ProM 6.3 with Discriminative Miner Plugin installed.
 This release allows the following command line switches:
 
--Duse-console = "true | false" - switches output between console and file on disk
+-D*use-console* = "true | false" - switches output between console and file on disk
 
 -Dlog = "path to logfile" - redirects output to the specified file (the default is log-<timestamp>.txt)
 
