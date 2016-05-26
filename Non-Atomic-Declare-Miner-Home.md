@@ -4,7 +4,7 @@ Non-atomic-declare-miner is a tool to discover declarative specifications from l
 ###Getting start
 
 The [distribution](https://github.com/processmining/non-atomic-declare-miner/tree/master/distribution) folder contains a binary distribution of ProM 6.3 with Discriminative Miner Plugin installed.
-This release allow the following command line switches:
+This release allows the following command line switches:
 
 -Duse-console = "true | false" in order to enable or disable the output in console
 
