@@ -6,11 +6,10 @@ Non-atomic-declare-miner is a tool to discover declarative specifications from l
 The [distribution](https://github.com/processmining/non-atomic-declare-miner/tree/master/distribution) folder contains a binary distribution of ProM 6.3 with Discriminative Miner Plugin installed.
 This release allows the following command line switches:
 
--D*use-console* = "true | false" - switches output between console and file on disk
+-D****use-console**** = "true | false" - switches output between console and file on disk
 
--Dlog = "path to logfile" - redirects output to the specified file (the default is log-<timestamp>.txt)
+-D****log**** = "path to logfile" - redirects output to the specified file (the default is log-<timestamp>.txt)
 
--Dlifecycle = "xes | bpi" - switches the reference lifecycle that the input log must conform to (XES standard or BPI2013)
+-D****lifecycle**** = "xes | bpi" - switches the reference lifecycle that the input log must conform to (XES standard or BPI2013)
 
--Dconfidence=\<float\> - chooses the confidence threshold that can be used to prune constraints (all rules below the provided confidence will be filtered out
-
+-D****confidence****=\<float\> - chooses the confidence threshold that can be used to prune constraints (all rules below the provided confidence will be filtered out
