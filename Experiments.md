@@ -8,6 +8,7 @@ The synthetic logs are obtained from the insurance claim process presented in [B
 This process describes the handling of health insurance claims in a travel agency, from the
 registration up to the claim archiving. The logs have been generated artificially by injecting them with 3 different behaviors.
 The experiments with synthetic logs have been conducted to verify that (i) the lifecycle identification with event correlations has been correctly implemented and (ii) the mining results reflect the behavior injected in the 3 synthetic logs.
+
 [BPI Challenge 2013](http://www.win.tue.nl/bpi/doku.php?id=2013:challenge&redirect=1id=2013/challenge):
 The log has been taken from an incident and problem management system called VINST. The VINST system includes the
 activities required to diagnose the root causes of incidents and to secure the resolution of those problems ensuring high levels of service quality and availability of services operated by Volvo IT.
